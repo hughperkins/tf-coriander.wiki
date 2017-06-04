@@ -6,7 +6,25 @@ A good way to help is to look back over the git history of a project until appro
 
 # Frameworks
 ## [Keras](https://github.com/fchollet/keras)
-TBC
+`pip install h5py keras==1.1.1` seems to do the trick. This corresponds to a bugfix release soon after the release of TF 0.11, so it is assumed that:
+
+* Compatibility with TF 0.11 was a goal at that time
+* Test cases all passed prior to the new version tag
+
+Most test cases pass under TF-Coriander 0.17.3, though one must explicitly install `h5py` as above for model saving and Checkpoints. For some reason Keras 1.1.1 doesn't pull `h5py` as a dependency.
+
+Test Issues:
+
+* There is a segfault in `tests/keras/layers/test_convolutional.py::test_upsampling_3d` which will kill a full-run of `py.test`, so I ran test-cases individually on files and directories.
+* There's a segfault in `tests/keras/layers/test_local.py::test_locallyconnected_2d`
+* Sometimes, `tests/integration_tests/test_temporal_data_tasks.py` tests will simply freeze during a test case and need to be `pkill`'d. Other times, they run OK, if slowly.
+
+Subjectively I've seen Keras working well initially for some publicly available tutorial code, only to freeze indefinitely at a certain stage during training. I haven't investigated this fully yet (again, not yet ready for an issue), but I suspect memory leakage. It may be a coincidence, but on the few occasions I've seen this happen, LSTM layers have been involved.
+
+## [Sonnet](https://github.com/ibab/sonnet)
+_Unknown_
+
+## [TF-Slim]()
 
 # Projects
 ## [pix2vox](https://github.com/maxorange/pix2vox)
