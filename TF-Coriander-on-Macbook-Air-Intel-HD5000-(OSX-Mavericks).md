@@ -25,5 +25,8 @@ Keras v1.1.1: `keras.utils.np_utils.teo_categorically(y, nb_classes)`
   * linear_regression.py - OK
   * logistic_regression.py - OK
   * nearest_neighbor - OK
-
+* 3_Neural_networks
+  * autoencoder.py - OK
+  * bidirectional.py - Error
+  * convolutional.py - Error
 
