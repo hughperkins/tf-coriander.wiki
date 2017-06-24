@@ -20,7 +20,7 @@ Keras v1.1.1: `keras.utils.np_utils.teo_categorically(y, nb_classes)`
 ##Running the examples:
 * 1_Introduction
   * basic_operations.py - OK
-  * helloworld.py - Error
+  * helloworld.py - Error - This is expected see issue #55
 * 2_Basic_models
   * linear_regression.py - OK
   * logistic_regression.py - OK
