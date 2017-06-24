@@ -8,6 +8,8 @@ Installed Keras 1.1.1
 ## Important Notes for Newbies:
 The documentation in keras.io currently is already for the new version (2.0), as following examples there may not be updated.
 
+Update:  You should look into [https://faroit.github.io/keras-docs/1.1.1/](https://faroit.github.io/keras-docs/1.1.1/)
+
 ### Examples:
 
 #### to_categorically function
