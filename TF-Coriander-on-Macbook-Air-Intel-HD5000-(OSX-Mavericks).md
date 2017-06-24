@@ -21,6 +21,9 @@ Keras v1.1.1: `keras.utils.np_utils.teo_categorically(y, nb_classes)`
 * 1_Introduction
   * basic_operations.py - OK
   * helloworld.py - Error
-
+* 2_Basic_models
+  * linear_regression.py - OK
+  * logistic_regression.py - OK
+  * nearest_neighbor - OK
 
 
