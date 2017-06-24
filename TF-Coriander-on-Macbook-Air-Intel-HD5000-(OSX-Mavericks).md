@@ -16,3 +16,11 @@ Update:  You should look into [https://faroit.github.io/keras-docs/1.1.1/](https
 Keras Documentation: `keras.utils.to_categorically(y, num_classes)`
 
 Keras v1.1.1: `keras.utils.np_utils.teo_categorically(y, nb_classes)`
+
+##Running the examples:
+* 1_Introduction
+  * basic_operations.py - OK
+  * helloworld.py - Error
+
+
+
