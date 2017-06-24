@@ -1,0 +1,16 @@
+## Installation:
+### TF-Coriander
+Use the pre-built wheel [here](https://github.com/hughperkins/tf-coriander/releases/download/v0.18.3/tensorflow-cl-v0.18.3-macsierra-python3.zip).
+
+### Keras
+Installed Keras 1.1.1
+
+## Important Notes for Newbies:
+The documentation in keras.io currently is already for the new version (2.0), as following examples there may not be updated.
+
+### Examples:
+
+#### to_categorically function
+Keras Documentation: `keras.utils.to_categorically(y, num_classes)`
+
+Keras v1.1.1: `keras.utils.np_utils.teo_categorically(y, nb_classes)`
