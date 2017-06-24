@@ -29,6 +29,6 @@ Keras v1.1.1: `keras.utils.np_utils.teo_categorically(y, nb_classes)`
   * nearest_neighbor - OK
 * 3_Neural_networks
   * autoencoder.py - OK
-  * bidirectional.py - Error [edit from Hugh: I think you need to define the environment variable `export  COCL_OFFSETS_32BIT=1`, and then this should work ok
+  * bidirectional.py - Error [edit from Hugh: I think you need to define the environment variable `export  COCL_OFFSETS_32BIT=1`, and then this might work ok]
   * convolutional.py - Error
 
